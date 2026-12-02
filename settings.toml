@@ -24,3 +24,4 @@ FIRESTORE_DATABASE = "patient-simulator-db"
 # et une commande par document, sous iob_tracking/{patient_id}/commands
 IOB_COLLECTION = "iob_tracking"
 INSULIN_DURATION_MINUTES = 180  # Durée d'action de l'insuline (3 heures)
+
